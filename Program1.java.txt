@@ -1,0 +1,6 @@
+class Program1 {
+      public Static  void main(String[] args){
+              int x=35
+	      System.out.println(x);
+	      	}
+}

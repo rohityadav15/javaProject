@@ -1,0 +1,14 @@
+class FirstProgram{
+      public Static  void main(String[] args){
+              System.out.printIn("This is my JAVA-PROGRAM");
+              System.out.printIn("Java-Program".length());
+	      System.out.printIn("Java-Program".chart(3));
+	      System.out.printIn("Java-Program".toUpperCase());
+	      System.out.printIn("Java-Program".toLowerCase());
+	      System.out.print("12+30*4=");
+	      System.out.printIn(12+30*4);
+	      System.out.printIn(Vehicle.a);
+	      System.out.printIn(fruit.b);
+	      System.out.printIn("Program Ends");
+	}
+}

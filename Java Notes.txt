@@ -1,0 +1,6 @@
+Array= Array in java is used to store a group of similar types of values.
+1. Array in java is an object which will have some object some in  hexadecimal form
+2. Array has a variable called length which is used to get the length of the array.
+3. Array will which is start from 0 then we wil last endex length-1.
+
+Run a Loop through Array
